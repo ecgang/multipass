@@ -353,7 +353,6 @@ void AppleVZVirtualMachine::set_state(applevz::AppleVMState vm_state)
     handle_state_update();
 }
 
-
 void AppleVZVirtualMachine::initialize_vm_handle()
 {
     // TODO: Assert after suspend to disk implemented

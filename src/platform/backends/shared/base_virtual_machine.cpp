@@ -319,7 +319,9 @@ void mp::BaseVirtualMachine::detect_aborted_start()
         shutdown_while_starting = true;
         state_wait.notify_all();
         if (expected_shutdown)
+        {
             throw IntentionalShutdownException(vm_name);
+        }
         std::string msg{"Instance shutdown during start"};
         if (!saved_error_msg.empty())
             msg += ": " + saved_error_msg;
